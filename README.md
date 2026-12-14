@@ -20,7 +20,7 @@
 - 🤖 Passionate about Artificial Intelligence
 - 🧠 Exploring Deep Learning & Computer Vision
 - 🚀 Building AI-powered applications
-- 🏆 Hackathon Runner-up
+- 🏆 Hackathon Team_Leader
 - 🌌 Interested in futuristic UI/UX and innovative products
 
 <br clear="right"/>
